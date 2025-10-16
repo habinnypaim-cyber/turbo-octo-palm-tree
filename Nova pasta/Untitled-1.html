@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperação Imediata de PIX Perdido em Golpe</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+        .bg-authority {
+            background-color: #1F2937; /* Navy Blue - Autoridade */
+        }
+        .text-accent {
+            color: #F59E0B; /* Dourado para destaque */
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 14px 0 rgba(245, 158, 11, 0.4);
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px 0 rgba(245, 158, 11, 0.6);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen flex flex-col items-center">
+
+    <main class="w-full max-w-xl mx-auto p-4 md:p-8">
+
+        <!-- 1. Acima da Dobra (Promessa de Autoridade) -->
+        <section class="bg-authority text-white p-6 md:p-10 rounded-t-xl shadow-2xl border-b-4 border-accent">
+            <p class="text-accent font-semibold uppercase tracking-widest text-center mb-3 text-sm md:text-base">
+                URGENTE: Fraude Bancária e a Tese da Falha de Segurança
+            </p>
+            <h1 class="text-3xl md:text-4xl font-extrabold leading-tight text-center mb-6">
+                Recupere Seu Capital Perdido no <span class="text-accent">GOLPE do PIX</span> com Ação de Bloqueio Imediato
+            </h1>
+            <h2 class="text-xl font-light text-center mb-8">
+                **Não aceite ser culpado.** Nossa intervenção busca a **responsabilidade do banco** em até 24h.
+            </h2>
+            
+            <!-- Bullet Points de Alta Promessa / Valor -->
+            <div class="space-y-3 text-lg font-medium">
+                <p class="flex items-center">
+                    <i data-lucide="shield-check" class="w-6 h-6 text-accent mr-3 flex-shrink-0"></i>
+                    Tese de **Responsabilidade Objetiva** do Banco.
+                </p>
+                <p class="flex items-center">
+                    <i data-lucide="gavel" class="w-6 h-6 text-accent mr-3 flex-shrink-0"></i>
+                    Ação de **Bloqueio e Rastreio** (BACEN JUD) em 24h.
+                </p>
+                <p class="flex items-center">
+                    <i data-lucide="award" class="w-6 h-6 text-accent mr-3 flex-shrink-0"></i>
+                    Análise Profissional **Especializada**, indispensável para o sucesso.
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. Como Funciona (Mínimo de Passos) -->
+        <section class="bg-white p-6 md:p-10 shadow-lg border-b border-gray-200">
+            <h3 class="text-2xl font-extrabold text-center mb-8">
+                Sua Ordem de Bloqueio em <span class="text-accent">3 Passos de Urgência</span>
+            </h3>
+            <div class="grid grid-cols-3 gap-4 text-center">
+                <!-- Passo 1 -->
+                <div class="p-2">
+                    <i data-lucide="file-text" class="w-8 h-8 text-accent mx-auto mb-2"></i>
+                    <p class="text-sm font-bold">1. Contato e BO</p>
+                    <p class="text-xs text-gray-500">Envie o BO e o comprovante do PIX.</p>
+                </div>
+                <!-- Passo 2 -->
+                <div class="p-2">
+                    <i data-lucide="zap" class="w-8 h-8 text-accent mx-auto mb-2"></i>
+                    <p class="text-sm font-bold">2. Análise e Liminar</p>
+                    <p class="text-xs text-gray-500">Protocolo de Bloqueio em até 24h.</p>
+                </div>
+                <!-- Passo 3 -->
+                <div class="p-2">
+                    <i data-lucide="check-circle" class="w-8 h-8 text-accent mx-auto mb-2"></i>
+                    <p class="text-sm font-bold">3. Recuperação e Acompanhamento</p>
+                    <p class="text-xs text-gray-500">Receba as atualizações do processo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11/7. Ponto Final + CTA (O Formulário) -->
+        <section id="form-contato" class="bg-gray-50 p-6 md:p-10 rounded-b-xl shadow-2xl border-t border-gray-100">
+            <h3 class="text-2xl font-bold text-center mb-6">
+                <i data-lucide="alert-triangle" class="w-6 h-6 inline mr-2 text-red-600"></i> Pare a Perda: Agende Sua Análise Urgente!
+            </h3>
+            <form onsubmit="return handleFormSubmit(event)" class="space-y-4">
+                <div>
+                    <input type="text" placeholder="Seu Nome Completo" required class="w-full p-3 border-2 border-gray-300 rounded-lg focus:ring-accent focus:border-accent">
+                </div>
+                <div>
+                    <input type="tel" placeholder="Seu WhatsApp (Atendimento Prioritário)" required class="w-full p-3 border-2 border-gray-300 rounded-lg focus:ring-accent focus:border-accent">
+                </div>
+                <div>
+                    <input type="email" placeholder="Seu E-mail" required class="w-full p-3 border-2 border-gray-300 rounded-lg focus:ring-accent focus:border-accent">
+                </div>
+                
+                <button type="submit" class="cta-button w-full bg-accent text-gray-900 text-xl font-bold px-8 py-3 rounded-lg uppercase hover:bg-yellow-600 transition duration-300 transform">
+                    Quero a Análise e Estruturação do Meu Caso Agora
+                </button>
+            </form>
+
+            <!-- NOVO DISCLAIRMER DE VALOR/SERVIÇO -->
+            <p class="mt-4 text-center text-sm font-semibold text-gray-700">
+                O primeiro passo é a **Análise de Viabilidade Profissional**. Consulte nossa estrutura de atendimento após o contato.
+            </p>
+            <div id="message-box" class="mt-4 p-3 hidden rounded-lg text-center font-medium" role="alert"></div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="mt-8 mb-4 w-full">
+        <p class="text-xs text-gray-500 text-center">
+            &copy; 2024 Advocacia Consumerista Especializada. OAB/XX.
+        </p>
+    </footer>
+
+    <!-- JavaScript para Funcionalidades e Ícones -->
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+
+        // Lógica para o formulário (Simulação de envio)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const messageBox = document.getElementById('message-box');
+            
+            // Mensagem atualizada para refletir o processo consultivo/cobrança
+            messageBox.textContent = "Solicitação recebida! Nosso atendimento prioritário entrará em contato via WhatsApp para agendar sua Análise de Viabilidade Profissional. Aja rápido!";
+            messageBox.classList.remove('hidden', 'bg-red-100', 'text-red-800');
+            messageBox.classList.add('bg-green-100', 'text-green-800');
+            
+            // Limpa o formulário
+            event.target.reset();
+            
+            // Scroll para a mensagem
+            messageBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return false;
+        }
+    </script>
+</body>
+</html>
